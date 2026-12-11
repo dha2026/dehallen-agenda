@@ -7,8 +7,19 @@ X-WR-CALNAME:De Hallen Amsterdam - Agenda
 X-WR-CALDESC:Activiteiten agenda van De Hallen Amsterdam
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VEVENT
+UID:a223e390-76e9-50d5-896d-0f94ccf9f6cf@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20270106
+SUMMARY:Alzheimer Café
+DESCRIPTION:Categorie: Talks & Community\nCafé Belcampo\nMeer info: https:
+ //www.dehallen-amsterdam.nl/agenda/alzheimer-cafe
+URL:https://www.dehallen-amsterdam.nl/agenda/alzheimer-cafe
+CATEGORIES:Talks & Community
+END:VEVENT
+BEGIN:VEVENT
 UID:a8f33097-cc29-5a8e-95e5-a96bf5c5d276@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20261218
 SUMMARY:Talkshow Eva bijwonen
@@ -19,7 +30,7 @@ CATEGORIES:Kunst & Cultuur
 END:VEVENT
 BEGIN:VEVENT
 UID:ee9b6d76-db0d-509a-af2e-b9397a77c2ba@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20270101
 SUMMARY:Filmspecial: Nineties
@@ -30,7 +41,7 @@ CATEGORIES:Film
 END:VEVENT
 BEGIN:VEVENT
 UID:63d00259-9fdb-57e6-ac38-f6cb8c90f0b5@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Creative Lab - Holiday Gift Shop
@@ -42,7 +53,7 @@ CATEGORIES:Shops
 END:VEVENT
 BEGIN:VEVENT
 UID:2d2a4d51-ca59-592b-83f2-bdc99a2f09de@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261212
 SUMMARY:Make your own jeans & 2 days lab treatments (one week course)
@@ -55,7 +66,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:88706efc-5b69-5fa5-aba1-00bc58ac2548@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20270106
 SUMMARY:Expo: Illustratoren van The Maker Market
@@ -66,19 +77,8 @@ URL:https://www.dehallen-amsterdam.nl/agenda/expo-illustratoren-van-the-ma
 CATEGORIES:Expo
 END:VEVENT
 BEGIN:VEVENT
-UID:80e58686-7456-52d2-a678-aa6e09decb37@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Bands & Bites: Bertram & Kady
-DESCRIPTION:Categorie: Muziek\nDe Foodhallen\nMeer info: https://www.dehal
- len-amsterdam.nl/agenda/bands-bites-bertram-kady
-URL:https://www.dehallen-amsterdam.nl/agenda/bands-bites-bertram-kady
-CATEGORIES:Muziek
-END:VEVENT
-BEGIN:VEVENT
 UID:44701ab8-d3cb-542c-908b-296a6a518d43@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:De Na-zit | vrijmibo met (vinyl) DJs
@@ -90,7 +90,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac28fd3-955e-559a-8e64-98b73219fda7@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Workshop zeep maken
@@ -101,7 +101,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:241d8efd-d0f7-5a1c-bfea-4324c07ae06f@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Art\, Design & Vintage Markt
@@ -112,7 +112,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:5d010b2d-6f38-5d44-99ef-879a46547f29@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Workshop Parfum Maken
@@ -123,7 +123,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:4f98bebd-ae69-5b58-9f54-4773a0a949f0@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Haydn op Zondag
@@ -134,7 +134,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:334dd93d-e7b3-5528-a70c-6df88df5bd8f@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Merry Xmas! with Guilty Pleasures Amsterdam
@@ -146,7 +146,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:2b7f2349-19cf-52dd-88c4-1eab7936ff0e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Go Go Gospel Kerstshow 2026
@@ -157,7 +157,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:3e7ca4a7-30d0-5402-9327-83cb91d9fd9e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -170,7 +170,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:74da8e4e-2edf-53ab-bd34-6427fb896d04@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Bands & Bites: Daniela Valencia
@@ -181,7 +181,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:4e236dee-8b18-523f-9861-b41a70e2a87b@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:De Na-zit | vrijmibo met (vinyl) DJs
@@ -193,7 +193,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:df7c825a-bb8c-5770-8b9b-76ba2ec65e6f@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Workshop zeep maken
@@ -204,7 +204,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:3740eeef-f9a6-575d-a1d7-6ef0ca19632e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Workshop Parfum Maken
@@ -215,7 +215,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:150e7450-a477-545c-8a0b-50f3a6085a88@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Kerstmarkt De Hallen | Muziek & Optredens
@@ -227,7 +227,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:434e8722-196c-5773-8564-c6d79874c4f8@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Bands & Bites: Mossy Trio
@@ -238,7 +238,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:f22ad742-b2e3-57e4-a1d7-6016abf35fed@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Vinylmarkt
@@ -250,7 +250,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:c6d561ab-ae0b-5b61-9f75-fb3b2c1e8e78@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:De Na-zit | vrijmibo met (vinyl) DJs
@@ -262,7 +262,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:d03190e8-6240-54d1-8b0f-d393ebb4d744@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -275,7 +275,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:9c078acb-fe6f-586b-8b59-2944b7225d0f@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270227
 SUMMARY:Kleur in Donkere Dagen
@@ -286,7 +286,7 @@ CATEGORIES:Expo
 END:VEVENT
 BEGIN:VEVENT
 UID:c96f084c-95e4-518f-80ff-f3d3728c97f5@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Bands & Bites: Luis Melo
@@ -297,7 +297,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:953ec70f-530f-5000-818f-c11cb7bbd41e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:De Na-zit | vrijmibo met (vinyl) DJs
@@ -309,7 +309,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:921a06fc-f1c5-5158-ae5f-3b058f7a74aa@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Rollerdisco
@@ -320,7 +320,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:a0ebaf8f-84ec-59df-b987-af224bd9080e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Workshop zeep maken
@@ -331,7 +331,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:af4f0866-5003-51c9-87dd-4f89950c6aff@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Workshop Parfum Maken
@@ -341,8 +341,21 @@ URL:https://www.dehallen-amsterdam.nl/agenda/workshop-parfum-maken-3
 CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
+UID:122db216-4657-5238-8a32-aab125622a99@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Second Saturdays Dance - Beats\, Bodies & Books
+DESCRIPTION:Categorie: Kunst & Cultuur\nBibliotheek OBA De Hallen\nMeer in
+ fo: https://www.dehallen-amsterdam.nl/agenda/second-saturdays-dance---bea
+ ts-bodies-books
+URL:https://www.dehallen-amsterdam.nl/agenda/second-saturdays-dance---beat
+ s-bodies-books
+CATEGORIES:Kunst & Cultuur
+END:VEVENT
+BEGIN:VEVENT
 UID:490652cc-67dc-5b7e-94ba-e588751dca83@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:Make your own jeans (3-day course)
@@ -354,7 +367,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:7ebfd104-30ff-56e9-b9fb-7fc3eada1e3f@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Bands & Bites: Daniela Valencia
@@ -365,7 +378,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:37ad0dc1-1d25-5803-a5f8-636fd973d856@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:De Na-zit | vrijmibo met (vinyl) DJs
@@ -377,7 +390,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:e1deb17a-c631-5d8c-b9e4-8077c826f9c4@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Het Danspaleis
@@ -387,8 +400,19 @@ URL:https://www.dehallen-amsterdam.nl/agenda/het-danspaleis
 CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
+UID:b2f6cc0c-6766-5c0c-966c-27586b8ea580@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Muziek voor Baby’s en Peuters
+DESCRIPTION:Categorie: Families\nBibliotheek OBA De Hallen\nMeer info: htt
+ ps://www.dehallen-amsterdam.nl/agenda/muziek-voor-babys-en-peuters
+URL:https://www.dehallen-amsterdam.nl/agenda/muziek-voor-babys-en-peuters
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
 UID:3da86c0a-8efd-559f-b268-edb5c726a42d@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -400,8 +424,21 @@ URL:https://www.dehallen-amsterdam.nl/agenda/wondere-woensdagen-workshops-
 CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
+UID:34062881-3029-5940-b2a7-74e7c2669ba4@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Dialoogavond: Over de Generatiekloof Gesproken
+DESCRIPTION:Categorie: Talks & Community\nBibliotheek OBA De Hallen\nMeer 
+ info: https://www.dehallen-amsterdam.nl/agenda/dialoogavond-over-de-gener
+ atiekloof-gesproken
+URL:https://www.dehallen-amsterdam.nl/agenda/dialoogavond-over-de-generati
+ ekloof-gesproken
+CATEGORIES:Talks & Community
+END:VEVENT
+BEGIN:VEVENT
 UID:2a5c3ec4-e7eb-588a-87dc-dc56347c32fe@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:De Na-zit | vrijmibo met (vinyl) DJs
@@ -413,7 +450,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:b124afff-6d0a-5fbb-9bdc-47076de2696b@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Workshop zeep maken
@@ -424,7 +461,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:81626e84-9e3e-5095-988a-c23efc7c3fae@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Workshop Parfum Maken
@@ -434,70 +471,10 @@ URL:https://www.dehallen-amsterdam.nl/agenda/workshop-parfum-maken-4
 CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
-UID:b81ff310-b695-50c3-833a-ef92115f639b@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
-DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
- w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
-URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
- eater
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:82e3bcda-278e-5f90-ad98-1172943b748d@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
-DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
- w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
-URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
- eater
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:46a01167-0073-5917-a629-f96a29a8b7b3@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
-DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
- w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
-URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
- eater
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:0994d5b5-b66b-5935-b558-36f212f1fb00@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
-DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
- w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
-URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
- eater
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:582c54cf-19e1-562d-8d71-022375fb9391@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
-DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
- w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
-URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
- eater
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:9f472f47-32ed-5ce3-8912-8bdb15066f68@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+UID:69e79d83-afa1-50d0-bf56-c1b4df056bcc@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
 DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
  w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
@@ -507,7 +484,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:31b3cd6a-8ee0-5e5f-abc4-9722ac2808cd@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
@@ -519,7 +496,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:4b64e6cd-443b-51d2-a16a-08ba6515337c@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
@@ -530,8 +507,91 @@ URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
 CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
+UID:49760636-f714-53d9-b535-cd0120225260@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
+DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
+ w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
+URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
+ eater
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:8b8d3cce-b870-597f-887a-47e7c5f2b3a8@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
+DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
+ w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
+URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
+ eater
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:c03031d3-18f5-5016-9294-c48d899f7991@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
+DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
+ w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
+URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
+ eater
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:2f4031ce-e2db-5dbc-90c6-7c35309a1b1a@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
+DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
+ w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
+URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
+ eater
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:45087755-0fb5-5c93-9205-58849dbcb4ee@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
+DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
+ w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
+URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
+ eater
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:e93434d5-8c2d-5fd7-9fff-deba072d1333@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Het Meisje met de Zwavelstokje 3+ - Het Kleine Theater
+DESCRIPTION:Categorie: Families\nDe Hallen Studio's\nMeer info: https://ww
+ w.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-theater
+URL:https://www.dehallen-amsterdam.nl/agenda/meisje-zwavelstokje-kleine-th
+ eater
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:1b2e6983-f37e-5cb9-b3c0-24b8470f5edd@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Dorfmann & Bos – Barricade
+DESCRIPTION:Categorie: Muziek\nBibliotheek OBA De Hallen\nMeer info: https
+ ://www.dehallen-amsterdam.nl/agenda/dorfmann-bos---barricade
+URL:https://www.dehallen-amsterdam.nl/agenda/dorfmann-bos---barricade
+CATEGORIES:Muziek
+END:VEVENT
+BEGIN:VEVENT
 UID:80863b5b-718b-50be-b998-32bfe38d3316@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Bands & Bites: Giuls Duo
@@ -542,7 +602,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:e046a957-e563-5091-8459-c3d8d939b440@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:De Na-zit | vrijmibo met (vinyl) DJs
@@ -554,7 +614,7 @@ CATEGORIES:Muziek
 END:VEVENT
 BEGIN:VEVENT
 UID:441a831f-9108-58ce-bb38-3f8072bceb02@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The Maker Market
@@ -565,7 +625,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:cfc237bc-559b-5c82-95f4-1fbf532925ff@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:The Maker Market
@@ -576,7 +636,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:569ad7eb-a5d3-5ccd-90ba-6e99119ec83e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -588,8 +648,19 @@ URL:https://www.dehallen-amsterdam.nl/agenda/wondere-woensdagen-workshops-
 CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
+UID:107c1dc5-570d-5477-a942-d6b6bac750f8@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Art\, Design & Vintage Markt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/art-design-vintage-markt-7
+URL:https://www.dehallen-amsterdam.nl/agenda/art-design-vintage-markt-7
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
 UID:721922c9-cd29-5e8a-80ed-b9c37cb5b5af@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Vinylmarkt
@@ -600,7 +671,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:4f9467a5-3b41-591b-98d2-b4c955c27fe1@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -613,7 +684,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:6521b884-82c8-5e0d-b92c-cf499545f47a@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261212
 SUMMARY:Make your own jeans & 2 days lab treatments (one week course)
@@ -626,7 +697,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:e6528cc9-0ebb-5bd7-b105-a25618ce348d@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:The Maker Market
@@ -637,7 +708,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:273904bc-ae0a-5bec-a30a-fa39215bb823@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:The Maker Market
@@ -648,7 +719,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:4dbb020a-4830-5304-b37b-243a8641e68a@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -661,7 +732,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:d4b0fa34-5fd2-5c57-a7ff-7613df12f4f4@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:Make your own jeans (3-day course)
@@ -672,8 +743,151 @@ URL:https://www.dehallen-amsterdam.nl/agenda/make-your-own-jeans-3-day-cou
 CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
+UID:60e2d55f-a753-58d0-a155-246d3cb45058@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Art\, Design & Vintage Markt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/art-design-vintage-markt-8
+URL:https://www.dehallen-amsterdam.nl/agenda/art-design-vintage-markt-8
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c4f897-0805-5e32-8d3c-b44a0bd0e4d3@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:3fff0e1b-1f69-5e7e-9b42-4213a16d3cc5@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:38392e31-1d79-5f97-8675-034e832a8453@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:87888981-c8ca-5076-87c7-c2c62ef5776b@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:60655757-8aa7-524b-a54d-89771ea46ef2@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:220ffdd9-c355-5224-a9c2-9ad8728feace@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:bc18e59a-7769-5ff8-992c-db0107653e8b@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:840ddeab-0538-5c70-9f15-f115bd7b4dbe@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:91309766-c844-5d30-92f5-44fba92cee7f@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:150a5382-5d15-5595-9087-0a185b83500a@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:4b522a66-7454-5c46-8e70-c9f2bb180eef@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:a5a35b9b-17f5-5af0-8eef-23f526842417@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruil-club
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
 UID:591178ab-a6c4-58a1-bf39-489fd866632d@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
@@ -684,7 +898,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:a9eef7b9-534b-57c7-a33e-3f43a395a56e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
@@ -695,7 +909,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:419a289d-4b4a-564e-8339-453a823bb047@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
@@ -705,96 +919,8 @@ URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
 CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
-UID:4344b17d-7caa-5c20-a576-6580060f13df@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:fcdd4ff9-03f7-59ca-a640-c821826417ca@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:d7805f15-ac7a-5904-9074-1732ffae2682@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270406
-DTEND;VALUE=DATE:20270407
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:0adfd80e-10fe-56bd-884a-06018209555f@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:259850d7-3ff0-5268-aeec-96c7d98151c1@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:0f50ae73-691e-50bd-93f2-88a94e6bc255@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:c9739314-f462-5631-b731-8e84f368e77e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
-UID:a0d2a4e0-1772-5c4b-a7a2-6557b0f8182d@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
-DTSTART;VALUE=DATE:20270512
-DTEND;VALUE=DATE:20270513
-SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
-DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
- en-amsterdam.nl/agenda/de-ruil-club
-URL:https://www.dehallen-amsterdam.nl/agenda/de-ruil-club
-CATEGORIES:Families
-END:VEVENT
-BEGIN:VEVENT
 UID:39af1ec4-33f7-550f-976e-667d9a7cce9c@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -807,7 +933,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:d56dfd8f-4331-5f7a-98dd-a393d6e5e464@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:The Maker Market
@@ -818,7 +944,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:7113fb6f-a3b6-513b-905f-da247c796ec7@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:The Maker Market
@@ -829,7 +955,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:214d78f9-707a-500c-beb8-c8f19256d641@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -842,7 +968,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:f13239ba-9179-595b-86d6-76dbfeb44a78@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270408
 SUMMARY:Make your own jeans (3-day course)
@@ -853,8 +979,19 @@ URL:https://www.dehallen-amsterdam.nl/agenda/make-your-own-jeans-3-day-cou
 CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
+UID:db7d073c-8f78-5150-808d-ae9b85f72178@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Art\, Design & Vintage Markt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/art-design-vintage-markt-9
+URL:https://www.dehallen-amsterdam.nl/agenda/art-design-vintage-markt-9
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
 UID:e0da70ce-bf32-516b-9805-42d4331bc8e9@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -866,8 +1003,19 @@ URL:https://www.dehallen-amsterdam.nl/agenda/wondere-woensdagen-workshops-
 CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
+UID:d8d57180-fe3c-5e0e-bd02-acfa79393510@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Vinylmarkt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/vinylmarkt-2
+URL:https://www.dehallen-amsterdam.nl/agenda/vinylmarkt-2
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
 UID:5c5b593f-38ab-5cb3-9357-1c9c489890cd@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:The Maker Market
@@ -878,7 +1026,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:116cc13a-c54c-5a43-8d99-97acd03cc8c4@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:The Maker Market
@@ -889,7 +1037,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:8b0ce066-b5c9-5815-8da3-a42633c97f33@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -902,7 +1050,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:911c45d4-13ae-5b16-9603-7575e5b5e49c@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -915,7 +1063,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:93d3d01b-d31b-5477-b1a6-94282aaca1e5@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:The Maker Market
@@ -926,7 +1074,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:9af63ed6-2e16-57fe-8b00-f63878db942b@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:The Maker Market
@@ -937,7 +1085,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:b1e84a47-5669-5d13-9b40-23cfc6b23977@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:Make your own jeans (3-day course)
@@ -949,7 +1097,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:fefdf61d-67f0-519a-ba2c-211c46a3c6c8@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -961,8 +1109,19 @@ URL:https://www.dehallen-amsterdam.nl/agenda/wondere-woensdagen-workshops-
 CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
+UID:8a1b865e-5f5e-587a-bdb4-2aec5e884dce@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Vinylmarkt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/vinylmarkt-3
+URL:https://www.dehallen-amsterdam.nl/agenda/vinylmarkt-3
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
 UID:641089c9-1cfa-538d-9dbf-26f6ddd0ab69@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -975,7 +1134,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:be1401f7-78f7-50b3-9e3e-f929a5d11e26@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:The Maker Market
@@ -986,7 +1145,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:9ef5abdc-4bbc-5c29-95c8-315eda6b1bdb@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:The Maker Market
@@ -997,7 +1156,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:034a86e7-24d1-5773-9255-6a5e5010cead@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Wondere Woensdagen Workshops 5+ - Motherhood Amsterdam
@@ -1010,7 +1169,7 @@ CATEGORIES:Families
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd4048b-f33c-55f3-ab2c-f1f51844e9bf@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270717
 SUMMARY:Summer School Make your own jeans & 2 days lab treatments (one wee
@@ -1024,7 +1183,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:a29ea226-2dd3-5b9e-afcb-037566706709@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270724
 SUMMARY:Summer School Make your own jacket or  jeans & 2 days lab treatmen
@@ -1038,7 +1197,7 @@ CATEGORIES:Workshops & Maken
 END:VEVENT
 BEGIN:VEVENT
 UID:8c882c64-0703-5e07-8dd1-c39071264878@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:The Maker Market
@@ -1049,7 +1208,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:6f1ddff9-1a09-55a6-b39f-c3989ae2656e@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:The Maker Market
@@ -1059,8 +1218,19 @@ URL:https://www.dehallen-amsterdam.nl/agenda/the-maker-market-14
 CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
+UID:46b99c96-7ae3-5b23-9f87-cbea5158bf36@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Vinylmarkt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/vinylmarkt-4
+URL:https://www.dehallen-amsterdam.nl/agenda/vinylmarkt-4
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
 UID:ce9b5b65-e9a5-5397-bf47-0518801a1847@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:The Maker Market
@@ -1071,7 +1241,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:0c7ea83f-f9d2-5a73-80e1-9fe962837724@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:The Maker Market
@@ -1082,7 +1252,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:f4de0b5c-b10a-5b5f-8ff7-360a525e2ce0@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270927
 SUMMARY:The Maker Market
@@ -1093,7 +1263,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:e82be910-81ec-5a38-9ef0-5cdafdb9e2d0@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:The Maker Market
@@ -1103,8 +1273,19 @@ URL:https://www.dehallen-amsterdam.nl/agenda/the-maker-market-18
 CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
+UID:84027960-3ea4-53f9-aed6-9adb3bea4140@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:Vinylmarkt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/vinylmarkt-5
+URL:https://www.dehallen-amsterdam.nl/agenda/vinylmarkt-5
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
 UID:5268e7cd-5867-5156-bc61-ad9bed4a8a93@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271101
 SUMMARY:The Maker Market
@@ -1115,7 +1296,7 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:36eb3b2e-d848-58de-b516-13e7c5fb2139@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:The Maker Market
@@ -1125,8 +1306,32 @@ URL:https://www.dehallen-amsterdam.nl/agenda/the-maker-market-20
 CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
+UID:7b87af55-f249-5d52-b003-5aa333bdf7a7@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruilclub---kinder-speelgoed-en-kleding-ruilen
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruilclub---kinder-speelgoe
+ d-en-kleding-ruilen
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
+UID:84c511d9-0b39-51e8-882a-80d45b6a9fe4@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:De Ruilclub - kinder speelgoed en kleding ruilen
+DESCRIPTION:Categorie: Families\nDe Passage\nMeer info: https://www.dehall
+ en-amsterdam.nl/agenda/de-ruilclub---kinder-speelgoed-en-kleding-ruilen-2
+URL:https://www.dehallen-amsterdam.nl/agenda/de-ruilclub---kinder-speelgoe
+ d-en-kleding-ruilen-2
+CATEGORIES:Families
+END:VEVENT
+BEGIN:VEVENT
 UID:77de90d4-eb7b-53cd-9773-550fbc54f09b@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20271127
 DTEND;VALUE=DATE:20271128
 SUMMARY:The Maker Market
@@ -1137,13 +1342,24 @@ CATEGORIES:Markt
 END:VEVENT
 BEGIN:VEVENT
 UID:62b5b8c0-e14d-5421-8629-24f682e28491@dehallen-amsterdam.nl
-DTSTAMP:20261210T203552Z
+DTSTAMP:20261211T214307Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
 SUMMARY:The Maker Market
 DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
  amsterdam.nl/agenda/the-maker-market-22
 URL:https://www.dehallen-amsterdam.nl/agenda/the-maker-market-22
+CATEGORIES:Markt
+END:VEVENT
+BEGIN:VEVENT
+UID:16a05cef-14bc-5838-8d50-65c019deb643@dehallen-amsterdam.nl
+DTSTAMP:20261211T214307Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Vinylmarkt
+DESCRIPTION:Categorie: Markt\nDe Passage\nMeer info: https://www.dehallen-
+ amsterdam.nl/agenda/vinylmarkt-6
+URL:https://www.dehallen-amsterdam.nl/agenda/vinylmarkt-6
 CATEGORIES:Markt
 END:VEVENT
 END:VCALENDAR
